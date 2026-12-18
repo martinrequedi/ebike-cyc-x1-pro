@@ -1,0 +1,6 @@
+# chat screenshot with a third party
+photos/c4fed4d2-*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
